@@ -1,309 +1,39 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#29245f">
-<meta name="description" content="سامانه هوشمند آموزش و بازی عربی هفتم، درس اول؛ همراه با پنل معلم و کارنامه آنلاین">
-<title>باشگاه یادگیری عربی هفتم | درس اول</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c58"><title>آزمون آنلاین دین و زندگی دهم | درس اول</title>
 <style>
-:root{--navy:#29245f;--navy2:#403786;--purple:#6857c8;--cyan:#2bb9c5;--mint:#dff8f2;--gold:#ffc45f;--coral:#ff8075;--ink:#272541;--muted:#77758d;--line:#eae7f2;--paper:#fff;--bg:#f5f4fb;--shadow:0 12px 35px rgba(41,36,95,.09);--r:21px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
-button,input,select{font:inherit}button{cursor:pointer}
-.hero{background:linear-gradient(115deg,#211d50,#3d3487 58%,#6958c6);color:#fff;padding:19px max(16px,calc((100vw - 1200px)/2)) 27px;position:relative;overflow:hidden}
-.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:320px;height:320px;left:-125px;top:-210px}.hero:after{width:230px;height:230px;left:auto;right:-95px;top:110px}
-.hero-inner{max-width:1200px;margin:auto;position:relative;z-index:1}
-.bismillah{text-align:center;font-family:Amiri,serif;font-size:clamp(28px,4vw,39px);color:#ffe0a2;text-shadow:0 2px 12px #100d39;margin:0 0 7px;line-height:1.55}
-.brandline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:49px;height:49px;border-radius:16px;background:linear-gradient(145deg,#ffd67f,#ff8e78);display:grid;place-items:center;font-size:25px;box-shadow:0 8px 20px #17133c66}
-.brand h1{font-size:20px;margin:0}.brand p{font-size:12px;color:#d9d5ff;margin:0}
-.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #ffffff45;background:#ffffff16;border-radius:99px;padding:6px 12px;font-size:12px}
-.hero-content{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center;margin-top:22px}
-.hero h2{font-size:clamp(25px,4vw,38px);line-height:1.4;margin:0 0 8px}.hero h2 span{color:#ffd27b}.hero p{color:#e5e2ff;margin:0 0 17px;max-width:620px}
-.hero-art{width:100%;max-width:400px;justify-self:center;filter:drop-shadow(0 15px 20px #15103d55)}
-main{max-width:1200px;margin:22px auto;padding:0 15px 55px}
-.identity{background:white;border:1px solid var(--line);border-radius:var(--r);padding:16px 19px;box-shadow:var(--shadow);display:flex;align-items:center;gap:13px;flex-wrap:wrap}
-.avatar{width:48px;height:48px;border-radius:15px;background:#fff2dc;display:grid;place-items:center;font-size:25px}
-.field{flex:1;min-width:170px}.field label{font-size:12px;font-weight:800;display:block;margin-bottom:3px}.field input,.field select{width:100%;border:1px solid #ddd8ed;border-radius:12px;padding:9px 11px;background:#fcfbff;outline:0}.field input:focus,.field select:focus{border-color:var(--purple);box-shadow:0 0 0 3px #6857c822}
-.btn{border:0;border-radius:13px;padding:10px 15px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.18s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--purple);color:#fff;box-shadow:0 7px 17px #6857c82b}.gold{background:var(--gold);color:#352953}.soft{background:#f0edff;color:var(--navy)}.light{background:#ffffff18;color:#fff;border:1px solid #ffffff50}.danger{background:#fff0ee;color:#ad453c}.small{padding:7px 11px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
-.stat{background:#fff;border:1px solid var(--line);border-radius:17px;padding:13px 15px;box-shadow:0 7px 20px #28235f09}.stat-top{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:12px}.stat strong{font-size:24px;color:var(--navy);display:block;margin-top:2px}.stat-icon{font-size:21px}
-.nav{display:flex;gap:8px;overflow-x:auto;padding:5px 1px 12px;scrollbar-width:thin}.nav button{white-space:nowrap;border:1px solid #e6e2f1;background:white;color:#5c5877;border-radius:13px;padding:9px 14px;font-weight:800}.nav button.active{background:var(--navy);color:white;border-color:var(--navy);box-shadow:0 7px 16px #28235f30}
-.view{display:none;animation:fade .22s ease}.view.active{display:block}@keyframes fade{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
-.head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0}.head h2{margin:0;font-size:22px;color:var(--navy)}.head p{margin:2px 0 0;color:var(--muted);font-size:13px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:19px;box-shadow:var(--shadow);margin-bottom:14px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}.info{border-radius:18px;padding:17px;background:linear-gradient(135deg,#f1efff,#fff);border:1px solid #e8e4fa}.info.mint{background:linear-gradient(135deg,#e8fbf6,#fff);border-color:#d6f1e9}.info h3{margin:0 0 6px;color:var(--navy);font-size:16px}.info p{margin:0;color:#66627e;font-size:13px}
-.alphabet{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.letter{border:1px solid #ebe8f4;border-radius:14px;background:#fff;padding:9px 4px;text-align:center;transition:.18s}.letter:hover{transform:translateY(-3px);border-color:#b9b0ee;background:#faf9ff}.letter .ar{font-family:Amiri,serif;font-size:29px;line-height:1.3;color:var(--navy);display:block}.letter .word{font-size:11px;font-weight:700;color:#5e5a78;display:block}.letter small{font-size:9px;color:#9995aa}
-.words{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.word{border:1px solid var(--line);border-radius:15px;padding:12px;text-align:center;background:linear-gradient(180deg,#fff,#fbfaff)}.word .arabic{font-family:Amiri,serif;font-size:25px;color:var(--navy);font-weight:bold}.word .fa{font-size:12px;color:#69657e}.word button{border:0;background:#f0edff;color:var(--purple);border-radius:9px;padding:4px 8px;margin-top:5px;font-size:11px}
-.dialogue{display:grid;grid-template-columns:1fr 1fr;gap:12px}.speech{background:#f5f3ff;border-radius:17px;padding:15px}.speech:nth-child(2){background:#effbf7}.speech strong{display:block;color:var(--navy);margin-bottom:6px}.speech p{margin:3px 0;font:20px Amiri,serif}.speech small{color:var(--muted);font-size:12px}
-.note{border-right:4px solid var(--gold);background:#fff8e9;padding:11px 14px;border-radius:11px;color:#63512e;font-size:13px}
-.games{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.game-card{border:1px solid var(--line);border-radius:19px;background:white;padding:16px;box-shadow:0 8px 25px #28235f0b;display:flex;gap:12px;align-items:flex-start}.game-icon{width:50px;height:50px;flex:0 0 50px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:#fff0d6}.game-card:nth-child(2) .game-icon{background:#e8f9f4}.game-card:nth-child(3) .game-icon{background:#f0edff}.game-card:nth-child(4) .game-icon{background:#ffe9e7}.game-card h3{margin:0 0 3px;color:var(--navy);font-size:15px}.game-card p{font-size:12px;color:var(--muted);margin:0 0 8px}
-.game-area{display:none}.game-area.active{display:block}.question{background:linear-gradient(135deg,#f4f1ff,#effcf8);border:1px solid #e5e0f6;border-radius:19px;padding:19px;text-align:center;margin:14px 0}.question .big-ar{font:42px Amiri,serif;color:var(--navy);line-height:1.5}.question h3{margin:4px 0;color:var(--navy)}.options{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:13px 0}.option{border:1px solid #e7e3f0;background:white;border-radius:12px;padding:11px;font-weight:700;color:#4f4b69}.option:hover{border-color:var(--purple);background:#f8f6ff}.option.correct{border-color:#3ab58a;background:#e8faf3;color:#147454}.option.wrong{border-color:#f18a7d;background:#fff0ee;color:#a84036}.option:disabled{cursor:default}
-.progress{height:8px;border-radius:99px;background:#eeeaf6;overflow:hidden;margin:10px 0}.progress>i{height:100%;display:block;background:linear-gradient(90deg,var(--cyan),var(--purple));width:0;transition:.3s}.feedback{min-height:28px;text-align:center;font-weight:800}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.result{text-align:center;padding:20px;background:#f4f1ff;border-radius:17px}.result strong{font-size:31px;color:var(--navy)}.result p{color:var(--muted)}
-.report-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.report-box{background:#f8f7fc;border-radius:14px;padding:14px;text-align:center}.report-box strong{font-size:23px;color:var(--navy);display:block}
-.teacher-gate{max-width:510px;margin:15px auto}.teacher-gate h3{color:var(--navy);margin-top:0}.teacher-form{display:grid;gap:10px}.teacher-form input{border:1px solid #ddd8ed;border-radius:12px;padding:11px;width:100%;background:#fcfbff}
-.hidden{display:none!important}.status{font-size:12px;border-radius:11px;padding:9px 12px;background:#fff8e9;color:#72531b}.status.ok{background:#e8faf3;color:#176d52}.status.bad{background:#fff0ee;color:#a84036}
-.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:680px;background:#fff}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;font-size:12px}th{background:#f4f1ff;color:var(--navy);font-weight:800}tr:last-child td{border-bottom:0}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:13px 0}.filters input,.filters select{border:1px solid #ddd8ed;border-radius:11px;padding:8px 10px;background:#fff;min-width:160px}
-.bars{display:flex;align-items:end;gap:12px;height:150px;padding:12px 5px 0;border-bottom:1px solid #ddd8ee}.bar-wrap{flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;height:100%;gap:5px}.bar{width:min(44px,70%);min-height:2px;border-radius:9px 9px 2px 2px;background:linear-gradient(180deg,#2bb9c5,#6857c8)}.bar-wrap small{font-size:10px;color:var(--muted)}
-.footer{text-align:center;color:#8a879e;font-size:12px;padding:22px 10px 0}.footer b{color:var(--navy)}
-.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%) translateY(20px);background:#242052;color:white;border-radius:12px;padding:10px 15px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:30;box-shadow:var(--shadow);max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-@media(max-width:760px){.hero-content{grid-template-columns:1fr;text-align:center;margin-top:15px}.hero p{margin-left:auto;margin-right:auto}.hero-art{max-width:260px;grid-row:1}.stats{grid-template-columns:repeat(2,1fr)}.alphabet{grid-template-columns:repeat(4,1fr)}.words{grid-template-columns:repeat(2,1fr)}.grid2,.dialogue,.games{grid-template-columns:1fr}.report-grid{grid-template-columns:1fr}.brandline{justify-content:center}}
-@media(max-width:390px){.alphabet{grid-template-columns:repeat(3,1fr)}.card{padding:14px}.stat strong{font-size:21px}}
-@media print{.hero,.nav,.btn,.identity{display:none!important}body{background:#fff}.view{display:block!important}.card,.stat{box-shadow:none}}
-</style>
-</head>
-<body>
-<header class="hero"><div class="hero-inner">
-<p class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</p>
-<div class="brandline">
- <div class="brand"><div class="brand-mark">📚</div><div><h1>باشگاه یادگیری عربی هفتم</h1><p>آموزش، بازی، ارزشیابی و گزارش پیشرفت</p></div></div>
- <span class="pill">پایه هفتم · درس اول · الْحُروفُ الْعَرَبِيَّةُ</span>
-</div>
-<div class="hero-content">
- <div><h2>یاد بگیر، بازی کن، <span>قهرمان حروف شو!</span></h2>
- <p>با حروف الفبای عربی آشنا شو، واژه‌ها را بخوان، گفت‌وگوی احمد و زهراء را تمرین کن و نتیجه‌ات را برای دبیر بفرست.</p>
- <div style="display:flex;gap:9px;justify-content:center;flex-wrap:wrap"><button class="btn gold" onclick="showView('student')">ورود دانش‌آموز ✨</button><button class="btn light" onclick="showView('teacher')">ورود دبیر 👩‍🏫</button></div></div>
- <svg class="hero-art" viewBox="0 0 420 270" role="img" aria-label="کتاب آموزشی حروف عربی">
- <circle cx="210" cy="135" r="115" fill="#fff" opacity=".08"/>
- <path d="M66 198 Q142 165 210 198 L210 235 Q138 207 66 235Z" fill="#17143d" opacity=".4"/>
- <path d="M76 84 Q146 63 210 96 L210 218 Q145 185 76 211Z" fill="#fffdf8" stroke="#d7d1ef" stroke-width="4"/>
- <path d="M210 96 Q275 63 344 84 L344 211 Q275 185 210 218Z" fill="#fff8e9" stroke="#d7d1ef" stroke-width="4"/>
- <path d="M210 96V218" stroke="#c7bfdf" stroke-width="4"/>
- <g fill="#40368d" font-family="serif" font-size="29" font-weight="bold"><text x="142" y="139" text-anchor="middle">أ ب ت</text><text x="142" y="178" text-anchor="middle">ث ج ح</text><text x="277" y="139" text-anchor="middle">خ د ذ</text><text x="277" y="178" text-anchor="middle">ر ز س</text></g>
- <path d="M102 68Q97 29 135 30Q164 31 160 60" fill="none" stroke="#ffd17a" stroke-width="8" stroke-linecap="round"/><circle cx="135" cy="23" r="9" fill="#ffd17a"/>
- <path d="M335 62l12-22 13 22z" fill="#ffbf55"/><circle cx="365" cy="48" r="5" fill="#29b9c5"/>
- <text x="210" y="260" text-anchor="middle" fill="#ffe1a6" font-size="13">حروف العربية · یادگیری با بازی</text></svg>
-</div></div></header>
-<main>
-<section class="identity">
- <div class="avatar">👩‍🎓</div>
- <div class="field"><label for="studentName">نام و نام خانوادگی</label><input id="studentName" maxlength="80" placeholder="نام دانش‌آموز"></div>
- <div class="field"><label for="className">کلاس / پایه</label><input id="className" maxlength="40" placeholder="مثلاً هفتم الف"></div>
- <button class="btn primary" onclick="saveIdentity()">ثبت مشخصات</button>
- <span class="pill" style="background:#f0edff;color:#51469b;border-color:#e4defa">ویژه دانش‌آموزان</span>
-</section>
-<section class="stats">
- <div class="stat"><div class="stat-top"><span>امتیاز من</span><span class="stat-icon">⭐</span></div><strong id="scoreStat">۰</strong><small>امتیاز کسب‌شده</small></div>
- <div class="stat"><div class="stat-top"><span>بازی تکمیل‌شده</span><span class="stat-icon">🎮</span></div><strong id="gamesStat">۰</strong><small>مرحله انجام‌شده</small></div>
- <div class="stat"><div class="stat-top"><span>پاسخ درست</span><span class="stat-icon">✅</span></div><strong id="correctStat">۰</strong><small>پاسخ موفق</small></div>
- <div class="stat"><div class="stat-top"><span>نشان من</span><span class="stat-icon">🏅</span></div><strong id="badgeStat" style="font-size:17px">تازه‌وارد</strong><small>بر اساس امتیاز</small></div>
-</section>
-<nav class="nav">
- <button class="active" data-view="student" onclick="showView('student')">📖 فضای دانش‌آموز</button>
- <button data-view="teacher" onclick="showView('teacher')">👩‍🏫 پنل معلم</button>
-</nav>
-
-<section id="student" class="view active">
- <nav class="nav" style="padding-top:0">
-  <button class="active" data-tab="learn" onclick="showTab('learn')">آموزش درس</button>
-  <button data-tab="words" onclick="showTab('words')">واژگان</button>
-  <button data-tab="conversation" onclick="showTab('conversation')">گفت‌وگو</button>
-  <button data-tab="games" onclick="showTab('games')">بازی‌ها</button>
-  <button data-tab="quiz" onclick="showTab('quiz')">آزمون</button>
-  <button data-tab="report" onclick="showTab('report')">کارنامه من</button>
- </nav>
- <section id="learn" class="tabview active">
-  <div class="head"><div><h2>📖 درس اول: الْحُروفُ الْعَرَبِيَّةُ</h2><p>شناخت حروف الفبا، تلفظ درست و معرفی ساده</p></div><span class="pill" style="background:#eeeaff;color:#5548a8;border-color:#e4defa">هدف درس</span></div>
-  <div class="grid2">
-   <div class="info"><h3>🎯 در این درس چه می‌آموزیم؟</h3><p>حروف الفبای عربی را می‌شناسیم، نمونه واژه‌های هر حرف را می‌خوانیم و با عبارت‌های ساده برای معرفی خود و اعضای خانواده آشنا می‌شویم.</p></div>
-   <div class="info mint"><h3>💡 روش یادگیری</h3><p>به حرف نگاه کن، نمونه واژه را با صدای بلند بخوان، سپس گفت‌وگو و تمرین‌های درس را با همکلاسی تمرین کن.</p></div>
-  </div>
-  <div class="card">
-   <div class="head"><div><h2>الفبای عربی و نمونه واژه‌های کتاب</h2><p>روی هر کارت بزن تا نمونه واژه شنیده شود.</p></div><button class="btn soft small" onclick="speak('أطفال، بلبل، توت، ثريا، جزيرة، حروف، خياط، دعاء، ذهن، ركوع، زائر، سجدة، شهيد، صندوق، ضعف، طبيب، ظهر، عسل، غروب، فيل، قلم، كتاب، لباس، معلم، نهر، هدهد، وطن، يتيم')">🔊 شنیدن نمونه‌ها</button></div>
-   <div class="alphabet" id="alphabetGrid"></div>
-  </div>
-  <div class="note"><b>یادآوری:</b> در معرفی درس اول کتاب، هدف آشنایی با حروف الفبای عربی، تلفظ درست حروف و معرفی ساده است. این درس قاعده دستوری مستقل و جداگانه‌ای ندارد.</div>
- </section>
- <section id="words" class="tabview" style="display:none">
-  <div class="head"><div><h2>🧠 واژه‌نامه درس اول</h2><p>واژه‌های درج‌شده در واژه‌نامه صفحه ۱۰ کتاب</p></div></div>
-  <div class="words" id="wordGrid"></div>
- </section>
- <section id="conversation" class="tabview" style="display:none">
-  <div class="head"><div><h2>💬 گفت‌وگوی درس: احمد و زهراء</h2><p>گفت‌وگو را بخوان و با همکلاسی خود اجرا کن.</p></div></div>
-  <div class="dialogue">
-   <div class="speech"><strong>👦 أَحْمَد</strong><p>أَنَا أَحْمَدُ.</p><p>هٰذَا أَبِي.</p><p>أَنَا أُحِبُّ أَبِي.</p><small>من احمد هستم. این پدر من است. من پدرم را دوست دارم.</small><br><button class="btn soft small" onclick="speak('أنا أحمد. هذا أبي. أنا أحب أبي.')">🔊 شنیدن عبارت‌ها</button></div>
-   <div class="speech"><strong>👧 زَهْراء</strong><p>أَنَا زَهْراءُ.</p><p>هٰذِهِ أُمِّي.</p><p>أَنَا أُحِبُّ أُمِّي.</p><small>من زهراء هستم. این مادر من است. من مادرم را دوست دارم.</small><br><button class="btn soft small" onclick="speak('أنا زهراء. هذه أمي. أنا أحب أمي.')">🔊 شنیدن عبارت‌ها</button></div>
-  </div>
-  <div class="card"><h3 style="margin-top:0;color:var(--navy)">تمرین کلاسی</h3><p>گفت‌وگوی درس را با همکلاسی خود اجرا کن. یک نفر نقش احمد و نفر دیگر نقش زهراء را بخواند.</p><div class="note">هدف تمرین: روخوانی و درک عبارت‌های ساده؛ نه ساختن جمله‌های جدید به زبان عربی.</div></div>
- </section>
- <section id="games" class="tabview" style="display:none">
-  <div class="head"><div><h2>🎮 شهر بازی حروف</h2><p>بازی را انتخاب کن، امتیاز بگیر و نتیجه را در کارنامه ثبت کن.</p></div></div>
-  <div id="gameMenu" class="games">
-   <article class="game-card"><div class="game-icon">🔎</div><div><h3>شکارچی حروف</h3><p>حرف آغازین نمونه واژه را پیدا کن.</p><button class="btn primary small" onclick="startGame('letter')">شروع بازی</button></div></article>
-   <article class="game-card"><div class="game-icon">🧩</div><div><h3>معنی‌یاب واژه‌ها</h3><p>معنی درست واژه‌های واژه‌نامه را انتخاب کن.</p><button class="btn primary small" onclick="startGame('meaning')">شروع بازی</button></div></article>
-   <article class="game-card"><div class="game-icon">🎯</div><div><h3>عبارت‌شناس</h3><p>عبارت درست را با معنی فارسی آن جور کن.</p><button class="btn primary small" onclick="startGame('phrase')">شروع بازی</button></div></article>
-   <article class="game-card"><div class="game-icon">🧠</div><div><h3>جای خالی را پر کن</h3><p>واژه مناسب را در عبارت درس انتخاب کن.</p><button class="btn primary small" onclick="startGame('fill')">شروع بازی</button></div></article>
-  </div>
-  <div id="gameArea" class="card game-area">
-   <div class="row"><b id="gameTitle">بازی</b><span id="gameCounter" class="pill" style="background:#f1efff;color:#51469b">پرسش ۱ از ۵</span></div>
-   <div class="progress"><i id="gameProgress"></i></div><div id="questionBox" class="question"></div><div id="optionsBox" class="options"></div><div id="feedback" class="feedback" aria-live="polite"></div>
-   <div class="row"><button class="btn soft" onclick="backGames()">بازگشت به بازی‌ها</button><button class="btn primary" id="nextQuestion" onclick="nextGameQuestion()" disabled>پرسش بعدی ←</button></div>
-  </div>
- </section>
- <section id="quiz" class="tabview" style="display:none">
-  <div class="head"><div><h2>📝 آزمون پایانی درس اول</h2><p>۱۰ پرسش از حروف، واژه‌نامه و گفت‌وگوی کتاب</p></div></div>
-  <div class="card"><div class="row"><b>آزمون یادگیری من</b><span id="quizCounter" class="pill" style="background:#f1efff;color:#51469b">برای شروع آماده‌ای؟</span></div><div class="progress"><i id="quizProgress"></i></div>
-   <div id="quizBox" class="question"><div style="font-size:40px">📝</div><h3>آماده‌ای دانسته‌هایت را بسنجی؟</h3><p>برای هر پاسخ درست ۱۰ امتیاز می‌گیری.</p><button class="btn primary" onclick="startQuiz()">شروع آزمون</button></div>
-   <div id="quizOptions" class="options"></div><div id="quizFeedback" class="feedback"></div><div style="text-align:left"><button class="btn primary" id="quizNext" onclick="nextQuiz()" disabled>بعدی</button></div>
-  </div>
- </section>
- <section id="report" class="tabview" style="display:none">
-  <div class="head"><div><h2>🏆 کارنامه من</h2><p>نتیجه فعالیت‌ها را برای دبیر ارسال کن.</p></div></div>
-  <div class="card"><h3 id="reportName" style="margin-top:0;color:var(--navy)">دانش‌آموز عزیز</h3>
-   <div class="report-grid"><div class="report-box">⭐ امتیاز کل<strong id="reportScore">۰</strong></div><div class="report-box">🎮 بازی تکمیل‌شده<strong id="reportGames">۰</strong></div><div class="report-box">✅ پاسخ درست<strong id="reportCorrect">۰</strong></div></div>
-   <div id="syncStatus" class="status" style="margin:15px 0">برای ارسال نتیجه، ابتدا نام و کلاس خود را ثبت کن.</div>
-   <button class="btn primary" onclick="submitResult()" id="submitResultBtn">ارسال نتیجه برای دبیر ☁️</button>
-   <button class="btn soft" onclick="window.print()">چاپ کارنامه</button>
-   <p style="font-size:11px;color:var(--muted)">پس از اتصال سامانه به پایگاه داده مرکزی، نتیجه در پنل معلم قابل مشاهده خواهد بود.</p>
-  </div>
- </section>
-</section>
-
-<section id="teacher" class="view">
- <div class="head"><div><h2>👩‍🏫 پنل مدیریت دبیر</h2><p>گزارش عملکرد و نتایج ثبت‌شده دانش‌آموزان</p></div><span class="pill" style="background:#eeeaff;color:#5548a8;border-color:#e4defa">دسترسی ویژه دبیر</span></div>
- <div id="teacherConfigNotice" class="status">برای فعال شدن پنل مرکزی، ابتدا اطلاعات پروژه پایگاه داده را در فایل config.js وارد و فایل‌ها را روی میزبان اینترنتی منتشر کنید.</div>
- <div id="teacherLogin" class="card teacher-gate">
-  <h3>ورود دبیر</h3><p style="font-size:12px;color:var(--muted)">با ایمیل و گذرواژه حساب مجاز دبیر وارد شوید. ایمیل باید در فهرست مجاز پایگاه داده ثبت شده باشد.</p>
-  <form class="teacher-form" onsubmit="teacherLogin(event)">
-   <input id="teacherEmail" type="email" placeholder="ایمیل دبیر" required>
-   <input id="teacherPassword" type="password" placeholder="گذرواژه" required>
-   <button class="btn primary" type="submit" id="loginBtn">ورود به پنل</button>
-  </form><div id="loginStatus" class="status hidden" style="margin-top:12px"></div>
- </div>
- <div id="teacherDashboard" class="hidden">
-  <div class="row" style="margin:12px 0"><div id="teacherWelcome" style="font-weight:800;color:var(--navy)"></div><button class="btn danger small" onclick="teacherLogout()">خروج از پنل</button></div>
-  <div class="stats">
-   <div class="stat"><div class="stat-top"><span>تعداد ارسال‌ها</span><span>📨</span></div><strong id="tSubmissions">۰</strong></div>
-   <div class="stat"><div class="stat-top"><span>دانش‌آموزان</span><span>👩‍🎓</span></div><strong id="tStudents">۰</strong></div>
-   <div class="stat"><div class="stat-top"><span>میانگین امتیاز</span><span>📊</span></div><strong id="tAverage">۰</strong></div>
-   <div class="stat"><div class="stat-top"><span>میانگین پاسخ درست</span><span>✅</span></div><strong id="tAccuracy">۰٪</strong></div>
-  </div>
-  <div class="card"><div class="row"><h3 style="margin:0;color:var(--navy)">نمودار توزیع امتیازها</h3><button class="btn soft small" onclick="loadTeacherData()">🔄 به‌روزرسانی</button></div><div class="bars" id="scoreBars"></div></div>
-  <div class="card"><div class="row"><h3 style="margin:0;color:var(--navy)">گزارش دانش‌آموزان</h3><button class="btn primary small" onclick="exportCSV()">دریافت فایل CSV</button></div>
-   <div class="filters"><input id="filterName" placeholder="جست‌وجوی نام..." oninput="renderTeacherTable()"><select id="filterClass" onchange="renderTeacherTable()"><option value="">همه کلاس‌ها</option></select><select id="filterSort" onchange="renderTeacherTable()"><option value="date">جدیدترین ارسال</option><option value="score">بیشترین امتیاز</option><option value="name">نام دانش‌آموز</option></select></div>
-   <div class="table-wrap"><table><thead><tr><th>نام دانش‌آموز</th><th>کلاس</th><th>امتیاز</th><th>بازی‌ها</th><th>آزمون‌ها</th><th>پاسخ درست</th><th>تاریخ ارسال</th></tr></thead><tbody id="teacherRows"><tr><td colspan="7">هنوز نتیجه‌ای ثبت نشده است.</td></tr></tbody></table></div>
-   <p style="font-size:11px;color:var(--muted)">هر ردیف نشان‌دهنده یک نوبت ارسال کارنامه است؛ یک دانش‌آموز ممکن است چند بار نتیجه ارسال کرده باشد.</p>
-  </div>
- </div>
-</section>
-<div class="footer">تهیه و تنظیم: <b>لیلا بیگی خردمند</b><br>سامانه آموزشی تعاملی عربی هفتم · درس اول · محتوای آموزشی بر اساس کتاب درسی ارسالی</div>
-</main><div class="toast" id="toast"></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./config.js"></script>
+:root{--navy:#123c58;--teal:#087e83;--gold:#e6b75a;--ink:#193244;--muted:#647786;--paper:#f4f7f8;--line:#dce6e9;--good:#16794b;--bad:#b43c3c}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#eaf2f4,#f8f6ef);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.9}.wrap{max-width:850px;margin:32px auto;padding:0 16px}.hero{background:linear-gradient(135deg,#123c58,#087e83);color:#fff;border-radius:24px;padding:28px 30px;box-shadow:0 14px 35px #123c5828;position:relative;overflow:hidden}.hero:after{content:"۞";position:absolute;left:20px;top:-50px;font-size:180px;color:#ffffff12}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff50;border-radius:99px;padding:2px 13px;font-size:13px}.hero h1{font-size:clamp(23px,4vw,34px);margin:12px 0 2px}.hero p{margin:3px 0;color:#e3f2f1}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.meta span{background:#ffffff16;border-radius:10px;padding:5px 11px;font-size:13px}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:18px;box-shadow:0 8px 25px #123c580b}.intro{text-align:center}.intro h2{color:var(--navy);margin:0 0 8px}.btn{border:0;border-radius:12px;padding:12px 23px;font:inherit;font-weight:700;cursor:pointer;background:var(--teal);color:white;transition:.15s}.btn:hover{filter:brightness(.94);transform:translateY(-1px)}.btn.secondary{background:#e9f1f3;color:var(--navy)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.muted{color:var(--muted);font-size:13px}.bar{height:9px;background:#e8eef0;border-radius:99px;overflow:hidden;margin:13px 0 20px}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .25s}.qnum{color:var(--teal);font-weight:700;font-size:14px}.question{font-size:19px;font-weight:700;margin:8px 0 18px}.options{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:11px;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;background:#fff}.option:hover{border-color:#77b7b7;background:#f7fbfb}.option input{margin-top:8px;accent-color:var(--teal);transform:scale(1.15)}.option:has(input:checked){border-color:var(--teal);background:#eff9f8}.feedback{margin-top:16px;border-radius:12px;padding:12px 15px;font-size:14px}.feedback.good{background:#edf8f1;color:var(--good);border:1px solid #ccebd8}.feedback.bad{background:#fff3f1;color:var(--bad);border:1px solid #f1d4ce}.actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.hidden{display:none!important}.score{font-size:46px;color:var(--teal);font-weight:800}.result-list{padding:0;list-style:none}.result-list li{padding:10px 0;border-bottom:1px solid var(--line)}footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
+@media(max-width:560px){.wrap{margin:14px auto}.hero{padding:22px}.panel{padding:18px}.actions .btn{flex:1;padding:10px 12px}.question{font-size:17px}}
+</style></head>
+<body><main class="wrap">
+<header class="hero"><span class="tag">سامانه آزمون آنلاین</span><h1>دین و زندگی دهم</h1><p>آزمون درس اول: هدف زندگی</p><div class="meta"><span>رشته: علوم انسانی</span><span>۱۰ پرسش</span><span>سطح: متوسط و مفهومی</span><span>تهیه‌کننده: لیلا بیگی خردمند</span></div></header>
+<section id="start" class="panel intro"><h2>به آزمون خوش آمدید</h2><p>به پرسش‌ها با دقت پاسخ دهید. پس از ثبت هر پاسخ، بازخورد آموزشی نمایش داده می‌شود و در پایان نتیجه آزمون را خواهید دید.</p><p class="muted">این آزمون بر اساس درس اول کتاب دین و زندگی (۱)، چاپ ۱۴۰۵، تنظیم شده است.</p><button class="btn" id="begin">شروع آزمون</button></section>
+<section id="quiz" class="panel hidden"><div class="row"><span class="qnum" id="counter"></span><span class="muted" id="kind"></span></div><div class="bar"><i id="progress"></i></div><div class="question" id="question"></div><div class="options" id="options"></div><div id="feedback" class="feedback hidden" aria-live="polite"></div><div class="actions"><button class="btn secondary" id="prev">قبلی</button><button class="btn" id="check">ثبت پاسخ</button><button class="btn hidden" id="next">سؤال بعدی</button></div></section>
+<section id="result" class="panel hidden intro"><h2>نتیجه آزمون</h2><div class="score" id="score"></div><p id="summary"></p><ul class="result-list" id="review"></ul><button class="btn" id="restart">شرکت دوباره در آزمون</button></section>
+<footer>تهیه‌کننده: لیلا بیگی خردمند · دین و زندگی پایه دهم · درس اول</footer>
+</main>
 <script>
-const $=id=>document.getElementById(id);
-const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
-const alphabet=[
- ['أ','أَطفال'],['ب','بُلبُل'],['ت','توت'],['ث','ثُرَيّا'],['ج','جَزيرة'],['ح','حُروف'],['خ','خَيّاط'],
- ['د','دُعاء'],['ذ','ذِهن'],['ر','رُكوع'],['ز','زائِر'],['س','سَجدة'],['ش','شَهيد'],['ص','صُندوق'],
- ['ض','ضَعف'],['ط','طَبيب'],['ظ','ظُهر'],['ع','عَسَل'],['غ','غُروب'],['ف','فيل'],['ق','قَلَم'],
- ['ك','كِتاب'],['ل','لِباس'],['م','مُعَلِّم'],['ن','نَهر'],['ه','هُدهُد'],['و','وَطَن'],['ي','يَتيم']
+const questions=[
+{type:'چهارگزینه‌ای',multi:false,q:'چرا آفرینش جهان در نگاه درس اول، بیهوده و بدون هدف نیست؟',a:['زیرا آفرینش بر اساس حق و حکمت خالق است.','زیرا هر موجودی مستقلاً هدف خود را تعیین می‌کند.','زیرا جهان صرفاً برای سرگرمی انسان آفریده شده است.','زیرا هدف جهان فقط رفع نیازهای مادی انسان است.'],c:[0],f:['آفرینش بر اساس حق است و خالق حکیم و قدرتمند، کار بیهوده انجام نمی‌دهد.','متن درس هدفمندی آفرینش را به حکمت خالق نسبت می‌دهد.','درس تأکید می‌کند که آسمان‌ها و زمین به بازیچه آفریده نشده‌اند.','هدفمندی آفرینش به کل جهان مربوط است و به نیازهای مادی محدود نمی‌شود.'],hint:'به ارتباط میان حکمت خالق و چگونگی آفرینش جهان توجه کن.'},
+{type:'چهارگزینه‌ای',multi:false,q:'کدام گزینه تفاوت انسان با گیاهان و حیوانات را در حرکت به سوی هدف درست بیان می‌کند؟',a:['انسان هدف خود را می‌شناسد و انتخاب می‌کند؛ گیاهان طبیعی و حیوانات غریزی حرکت می‌کنند.','انسان و حیوان غریزی حرکت می‌کنند؛ گیاهان هدف خود را آگاهانه انتخاب می‌کنند.','انسان و حیوان هر دو هدف را آگاهانه انتخاب می‌کنند.','هدف انسان از آغاز ثابت است و نیازی به شناخت و انتخاب ندارد.'],c:[0],f:['این همان تفاوتی است که متن درس بیان می‌کند؛ انسان باید هدف خود را بشناسد و برگزیند.','درس انتخاب آگاهانه را ویژگی انسان می‌داند.','حیوانات مانند انسان هدف خود را آگاهانه انتخاب نمی‌کنند؛ حرکت آنها غریزی است.','درس بر ضرورت شناخت و انتخاب هدف توسط انسان تأکید دارد.'],hint:'به تفاوت رفتار آگاهانه با حرکت طبیعی و غریزی توجه کن.'},
+{type:'چندپاسخی',multi:true,q:'کدام ویژگی‌ها در درس اول به‌عنوان تفاوت‌های انسان با گیاهان و حیوانات مطرح شده‌اند؟ هر سه مورد درست را انتخاب کنید.',a:['انسان باید هدف خلقت خود را بشناسد و انتخاب کند.','انسان استعدادهای مادی و معنوی فراوانی دارد.','انسان روحیه بی‌نهایت‌طلب دارد و خواسته‌هایش پایان‌ناپذیر است.','انسان استعدادهای محدود دارد و با رسیدن به حدی از رشد متوقف می‌شود.'],c:[0,1,2],f:['این یکی از تفاوت‌های اصلی انسان است؛ انتخاب هدف بر عهده خود اوست.','درس برخورداری انسان از استعدادهای فراوان و گزینه‌های متعدد انتخاب را بیان می‌کند.','روحیه بی‌نهایت‌طلبی از ویژگی‌های مهم انسان در متن درس است.','این ویژگی به گیاهان و حیوانات نسبت داده شده است، نه انسان.'],hint:'سه تفاوت مطرح‌شده در متن را از نظر انتخاب، استعداد و نوع خواسته‌ها بررسی کن.'},
+{type:'چهارگزینه‌ای',multi:false,q:'بر اساس درس اول، ریشه اصلی اختلاف انسان‌ها در انتخاب هدف‌های زندگی چیست؟',a:['تفاوت در بینش و نگرش انسان‌ها نسبت به جهان، انسان و خود.','تفاوت در میزان امکانات اقتصادی خانواده‌ها.','وجود هدف‌های متفاوت برای هر گروه در آفرینش.','تفاوت در سن و محل زندگی افراد.'],c:[0],f:['متن درس اختلاف در هدف‌ها را نتیجه تفاوت در نوع نگاه و اندیشه انسان‌ها می‌داند.','امکانات اقتصادی علت اصلی اختلاف هدف‌ها در متن درس معرفی نشده است.','درس نمی‌گوید خدا برای هر گروه انسانی هدف خلقت متفاوتی قرار داده است.','سن و محل زندگی به‌عنوان ریشه اصلی اختلاف هدف‌ها در درس معرفی نشده‌اند.'],hint:'به توضیحی توجه کن که پس از مثال‌های پول، شهرت، خدمت و هنر آمده است.'},
+{type:'صحیح یا غلط',multi:false,q:'در ترجمه آیات ۱۸ تا ۲۰ سوره اسراء آمده است که خداوند هر دو گروه خواهان دنیا و آخرت را از عطای پروردگار بهره‌مند می‌کند؟',a:['صحیح','غلط'],c:[0],f:['درست است؛ در ترجمه آیات آمده است که خداوند هر دو گروه را از عطای پروردگار مدد می‌دهد.','این گزینه درست نیست؛ متن آیات از بهره‌مندی هر دو گروه از عطای پروردگار سخن می‌گوید.'],hint:'به عبارت ترجمه‌شده درباره مدد رساندن به هر دو گروه توجه کن.'},
+{type:'چهارگزینه‌ای',multi:false,q:'کدام برنامه‌ریزی با نتیجه تدبر در آیات سوره اسراء و جمع‌بندی درس هماهنگ است؟',a:['در نظر گرفتن هر دو نوع هدف، با اصل قرار دادن اهداف اخروی و تابع بودن اهداف دنیوی.','قرار دادن اهداف دنیوی به‌عنوان اصل و کنار گذاشتن اهداف اخروی.','حذف کامل اهداف دنیوی و کنار گذاشتن نعمت‌های مادی.','توجه به اهداف اخروی فقط در سال‌های پایانی زندگی.'],c:[0],f:['درس تأکید می‌کند برنامه زندگی باید شامل هر دو نوع هدف باشد، اما اهداف اخروی اصل و اهداف دنیوی تابع آنها باشند.','این برنامه‌ریزی جایگاه هدف‌های اصلی و فرعی را وارونه می‌کند.','درس بهره‌مندی از نعمت‌های دنیا را ضروری و خوب می‌داند، نه ممنوع.','درس بر برنامه‌ریزی درست زندگی تأکید دارد، نه به تعویق انداختن اهداف اخروی.'],hint:'به تفاوت میان هدف اصلی و هدف فرعی در نتیجه‌گیری درس توجه کن.'},
+{type:'صحیح یا غلط',multi:false,q:'قرار دادن اهداف اخروی به‌عنوان هدف اصلی زندگی، انسان را از بهره‌مندی از نعمت‌های دنیایی محروم می‌کند؟',a:['صحیح','غلط'],c:[1],f:['این داوری نادرست است؛ اصل بودن اهداف اخروی مانع بهره‌مندی از نعمت‌های دنیایی نمی‌شود.','درست است؛ تلاش برای رسیدن به نعمت‌های دنیا خوب و ضروری است، به شرط آنکه انسان از فرمان‌های خدا غافل نشود.'],hint:'به رابطه‌ای که درس میان بهره‌مندی از دنیا و غافل نشدن از فرمان خدا برقرار می‌کند، فکر کن.'},
+{type:'چهارگزینه‌ای',multi:false,q:'بر اساس بخش «برترین هدف»، جامع‌ترین و برترین هدف نهایی انسان چیست؟',a:['نزدیکی و تقرب به خداوند.','رسیدن به ثروت و امکانات بیشتر.','کسب شهرت و محبوبیت میان مردم.','رسیدن به قدرت و برتری اجتماعی.'],c:[0],f:['درس خداوند را سرچشمه همه خوبی‌ها و کمالات معرفی می‌کند و تقرب به او را هدف نهایی انسان می‌داند.','ثروت می‌تواند از اهداف دنیوی باشد، اما هدف نهایی و جامع انسان نیست.','شهرت یکی از خواسته‌های ممکن انسان است، اما در درس هدف نهایی معرفی نشده است.','قدرت اجتماعی هدف نهایی معرفی‌شده در درس نیست.'],hint:'به بخشی توجه کن که خداوند را سرچشمه اصلی همه خوبی‌ها و زیبایی‌ها معرفی می‌کند.'},
+{type:'چهارگزینه‌ای',multi:false,q:'منظور از «تقرب به خداوند» در درس اول چیست؟',a:['نزدیکی حقیقی و معنوی، نه نزدیکی مکانی و ظاهری.','حضور فیزیکی در مکان‌های مقدس.','زندگی در کنار افراد مذهبی.','کناره‌گیری کامل از فعالیت‌های دنیوی.'],c:[0],f:['درس توضیح می‌دهد که تقرب به خداوند یک نزدیکی حقیقی است و به فاصله مکانی ارتباط ندارد.','حضور در مکان مقدس به‌تنهایی همان تقرب حقیقی به خداوند نیست.','هم‌مکانی با افراد مذهبی به‌تنهایی مفهوم تقرب حقیقی را بیان نمی‌کند.','درس تقرب به خدا را به معنای ترک کامل فعالیت‌های دنیوی نمی‌داند.'],hint:'در متن، نزدیکی حقیقی در برابر نزدیکی ظاهری و مکانی قرار گرفته است.'},
+{type:'چهارگزینه‌ای',multi:false,q:'کدام رفتار با انتخاب خداوند به‌عنوان مقصود اصلی زندگی سازگار است؟',a:['بهره‌گیری از نعمت‌های دنیا در چارچوب اجازه خدا و بهره‌مند ساختن دیگران.','کنار گذاشتن تمام امکانات مادی و مسئولیت‌های زندگی.','قرار دادن ثروت و شهرت به‌عنوان هدف نهایی زندگی.','بهره‌گیری از نعمت‌ها بدون توجه به فرمان‌های خدا.'],c:[0],f:['درس بیان می‌کند انسان می‌تواند در کنار دل سپردن به خدا، از نعمت‌های دنیا به شیوه مجاز بهره ببرد و دیگران را نیز بهره‌مند سازد.','متن درس ترک کامل امکانات و مسئولیت‌های دنیوی را لازمه تقرب به خدا نمی‌داند.','ثروت و شهرت می‌توانند هدف‌های محدود دنیوی باشند، اما هدف نهایی انسان نیستند.','درس تأکید می‌کند که بهره‌مندی از دنیا نباید موجب غفلت از فرمان‌های خداوند شود.'],hint:'به نتیجه‌ای که درس برای انتخاب خدا به‌عنوان هدف اصلی زندگی بیان می‌کند، توجه کن.'}
 ];
-const glossary=[['أَب','پدر'],['أَبي','پدرم'],['أُحِبُّ','دوست دارم'],['أُمّ','مادر'],['أُمّي','مادرم'],['أَنَا','من'],['هٰذا','این [آقا]'],['هٰذِهِ','این [خانم]']];
-const phrases=[
- {ar:'أَنَا أَحْمَدُ.',fa:'من احمد هستم.'},
- {ar:'هٰذا أَبي.',fa:'این پدر من است.'},
- {ar:'أَنَا أُحِبُّ أَبي.',fa:'من پدرم را دوست دارم.'},
- {ar:'أَنَا زَهْراءُ.',fa:'من زهراء هستم.'},
- {ar:'هٰذِهِ أُمّي.',fa:'این مادر من است.'},
- {ar:'أَنَا أُحِبُّ أُمّي.',fa:'من مادرم را دوست دارم.'}
-];
-let stats={score:0,games:0,quizzes:0,correct:0,attempted:0,submissions:0};
-let game={type:'',items:[],index:0,locked:false,correct:0};
-let quiz={items:[],index:0,locked:false,correct:0};
-let cloud=null,teacherRows=[];
-const cfg=window.APP_CONFIG||{};
-function notify(m){$('toast').textContent=m;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2500)}
-function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function saveLocal(){localStorage.setItem('ar7-central-stats',JSON.stringify(stats));updateStats()}
-function loadLocal(){try{stats={...stats,...JSON.parse(localStorage.getItem('ar7-central-stats')||'{}')};$('studentName').value=localStorage.getItem('ar7-central-name')||'';$('className').value=localStorage.getItem('ar7-central-class')||'';}catch(e){}updateStats()}
-function saveIdentity(){const n=$('studentName').value.trim(),c=$('className').value.trim();if(n.length<2){notify('لطفاً نام و نام خانوادگی را وارد کن.');return}localStorage.setItem('ar7-central-name',n);localStorage.setItem('ar7-central-class',c);updateStats();notify('مشخصات دانش‌آموز ثبت شد 🌷')}
-function updateStats(){
- $('scoreStat').textContent=fa(stats.score);$('gamesStat').textContent=fa(stats.games);$('correctStat').textContent=fa(stats.correct);
- $('badgeStat').textContent=stats.score>=150?'قهرمان حروف':stats.score>=80?'ستاره عربی':stats.score>=30?'کوششگر':'تازه‌وارد';
- $('reportScore').textContent=fa(stats.score);$('reportGames').textContent=fa(stats.games);$('reportCorrect').textContent=fa(stats.correct);
- const n=localStorage.getItem('ar7-central-name')||'';$('reportName').textContent=n?`کارنامه یادگیری: ${n}`:'کارنامه دانش‌آموز عزیز';
-}
-function showView(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===id));window.scrollTo({top:document.querySelector('.nav').getBoundingClientRect().top+window.scrollY-8,behavior:'smooth'})}
-function showTab(id){document.querySelectorAll('.tabview').forEach(x=>{x.style.display=x.id===id?'block':'none'});document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));}
-function speak(t){try{if(!('speechSynthesis'in window)){notify('پخش صوت در این مرورگر پشتیبانی نمی‌شود');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.82;speechSynthesis.speak(u)}catch(e){notify('پخش صوت در دسترس نیست')}}
-function renderAlphabet(){$('alphabetGrid').innerHTML=alphabet.map(([l,w])=>`<button class="letter" onclick="speak('${w.replace(/'/g,"\\'")}')" aria-label="حرف ${l}"><span class="ar">${l}</span><span class="word">${w}</span><small>🔊 تلفظ</small></button>`).join('')}
-function renderGlossary(){$('wordGrid').innerHTML=glossary.map(([a,f])=>`<div class="word"><div class="arabic">${a}</div><div class="fa">${f}</div><button onclick="speak('${a.replace(/'/g,"\\'")}')">🔊 شنیدن</button></div>`).join('')}
-function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
-function others(a,correct,count=3){return shuffle(a.filter(x=>x!==correct)).slice(0,count)}
-function makeItems(type,count=5){
- if(type==='letter')return shuffle(alphabet).slice(0,count).map(([l,w])=>({q:`حرف آغازین واژه «${w}» کدام است؟`,big:w,answer:l,opts:shuffle([l,...others(alphabet.map(x=>x[0]),l)])}));
- if(type==='meaning')return shuffle(glossary).slice(0,count).map(([a,f])=>({q:'معنی درست این واژه کدام است؟',big:a,answer:f,opts:shuffle([f,...others(glossary.map(x=>x[1]),f)])}));
- if(type==='phrase')return shuffle(phrases).slice(0,count).map(p=>({q:`معنی «${p.ar}» کدام است؟`,big:p.ar,answer:p.fa,opts:shuffle([p.fa,...others(phrases.map(x=>x.fa),p.fa)])}));
- const fill=[
-  {q:'أَنَا ______ أَحْمَدُ.',big:'من احمد هستم.',answer:'أَحْمَدُ',opts:shuffle(['أَحْمَدُ','أَبي','أُمّي','أُحِبُّ'])},
-  {q:'هٰذا ______.',big:'این پدر من است.',answer:'أَبي',opts:shuffle(['أَبي','أُمّي','أَنَا','أُحِبُّ'])},
-  {q:'أَنَا أُحِبُّ ______.',big:'من پدرم را دوست دارم.',answer:'أَبي',opts:shuffle(['أَبي','أَنَا','هٰذا','أُمّ'])},
-  {q:'هٰذِهِ ______.',big:'این مادر من است.',answer:'أُمّي',opts:shuffle(['أُمّي','أَبي','أَنَا','هٰذا'])},
-  {q:'أَنَا أُحِبُّ ______.',big:'من مادرم را دوست دارم.',answer:'أُمّي',opts:shuffle(['أُمّي','أَبي','أَنَا','هٰذا'])}
- ];return shuffle(fill).slice(0,count);
-}
-function startGame(type){game={type,items:makeItems(type),index:0,locked:false,correct:0};$('gameMenu').style.display='none';$('gameArea').classList.add('active');$('gameTitle').textContent=({letter:'شکارچی حروف',meaning:'معنی‌یاب واژه‌ها',phrase:'عبارت‌شناس',fill:'جای خالی را پر کن'})[type];renderGame();$('gameArea').scrollIntoView({behavior:'smooth',block:'start'})}
-function renderGame(){let q=game.items[game.index];game.locked=false;$('gameCounter').textContent=`پرسش ${fa(game.index+1)} از ${fa(game.items.length)}`;$('gameProgress').style.width=`${game.index/game.items.length*100}%`;$('questionBox').innerHTML=`<h3>${q.q}</h3><div class="big-ar">${q.big}</div>`;$('optionsBox').innerHTML=q.opts.map(o=>`<button class="option" onclick="answerGame(this,'${safe(o)}')">${safe(o)}</button>`).join('');$('feedback').textContent='یکی از گزینه‌ها را انتخاب کن.';$('nextQuestion').disabled=true;$('nextQuestion').textContent=game.index===game.items.length-1?'دیدن نتیجه':'پرسش بعدی ←'}
-function answerGame(btn,val){if(game.locked)return;game.locked=true;let q=game.items[game.index];[...$('optionsBox').children].forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add('correct')});stats.attempted++;if(val===q.answer){game.correct++;stats.correct++;stats.score+=10;$('feedback').textContent='آفرین! پاسخ درست بود 🌟';$('feedback').style.color='#16845f'}else{btn.classList.add('wrong');$('feedback').textContent='این بار درست نبود؛ پاسخ درست: '+q.answer;$('feedback').style.color='#b34b40'}saveLocal();$('nextQuestion').disabled=false}
-function nextGameQuestion(){if(!game.locked)return;if(game.index<game.items.length-1){game.index++;renderGame();return}stats.games++;saveLocal();$('gameProgress').style.width='100%';$('questionBox').innerHTML=`<div class="result"><div style="font-size:43px">🏅</div><h3>بازی تمام شد!</h3><strong>${fa(game.correct)} از ${fa(game.items.length)}</strong><p>${fa(game.correct*10)} امتیاز کسب کردی.</p><button class="btn primary" onclick="startGame('${game.type}')">بازی دوباره</button></div>`;$('optionsBox').innerHTML='';$('feedback').textContent='';$('nextQuestion').disabled=true;$('gameCounter').textContent='پایان بازی'}
-function backGames(){$('gameArea').classList.remove('active');$('gameMenu').style.display='grid'}
-function startQuiz(){let q1=makeItems('letter',3),q2=makeItems('meaning',3),q3=makeItems('phrase',2),q4=makeItems('fill',2);quiz={items:shuffle([...q1,...q2,...q3,...q4]),index:0,locked:false,correct:0};renderQuiz()}
-function renderQuiz(){let q=quiz.items[quiz.index];quiz.locked=false;$('quizCounter').textContent=`پرسش ${fa(quiz.index+1)} از ۱۰`;$('quizProgress').style.width=`${quiz.index/10*100}%`;$('quizBox').innerHTML=`<h3>${q.q}</h3><div class="big-ar">${q.big}</div>`;$('quizOptions').innerHTML=q.opts.map(o=>`<button class="option" onclick="answerQuiz(this,'${safe(o)}')">${safe(o)}</button>`).join('');$('quizFeedback').textContent='';$('quizNext').disabled=true;$('quizNext').textContent=quiz.index===9?'پایان آزمون':'بعدی'}
-function answerQuiz(btn,val){if(quiz.locked)return;quiz.locked=true;let q=quiz.items[quiz.index];[...$('quizOptions').children].forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add('correct')});stats.attempted++;if(val===q.answer){quiz.correct++;stats.correct++;stats.score+=10;$('quizFeedback').textContent='پاسخ درست است! 👏';$('quizFeedback').style.color='#16845f'}else{btn.classList.add('wrong');$('quizFeedback').textContent='پاسخ درست: '+q.answer;$('quizFeedback').style.color='#b34b40'}saveLocal();$('quizNext').disabled=false}
-function nextQuiz(){if(!quiz.locked)return;if(quiz.index<9){quiz.index++;renderQuiz();return}stats.quizzes=(stats.quizzes||0)+1;saveLocal();$('quizProgress').style.width='100%';$('quizBox').innerHTML=`<div class="result"><div style="font-size:42px">🎓</div><h3>آزمون به پایان رسید</h3><strong>${fa(quiz.correct)} از ۱۰</strong><p>نمره: ${fa(quiz.correct*2)} از ۲۰</p><button class="btn primary" onclick="startQuiz()">تکرار آزمون</button></div>`;$('quizOptions').innerHTML='';$('quizFeedback').textContent='';$('quizNext').disabled=true;$('quizCounter').textContent='آزمون تکمیل شد'}
-function initCloud(){const u=cfg.SUPABASE_URL||'',k=cfg.SUPABASE_ANON_KEY||'';if(u.startsWith('https://')&&k.length>30&&window.supabase?.createClient){cloud=window.supabase.createClient(u,k);$('teacherConfigNotice').textContent='اتصال ابری پیکربندی شده است. برای ورود، از حساب مجاز دبیر استفاده کنید.';$('teacherConfigNotice').className='status ok';}else{$('teacherConfigNotice').textContent='نسخه فعلی آماده است، اما برای ذخیره مرکزی باید آدرس پروژه و کلید عمومی Supabase را در config.js وارد کنید؛ راهنما در بسته دانلودی قرار دارد.'}}
-async function submitResult(){
- const name=(localStorage.getItem('ar7-central-name')||$('studentName').value).trim(),cls=(localStorage.getItem('ar7-central-class')||$('className').value).trim();
- if(name.length<2){notify('ابتدا نام دانش‌آموز را ثبت کن.');return}
- if(!cloud){$('syncStatus').textContent='اتصال مرکزی هنوز تنظیم نشده است. نتیجه فعلاً فقط روی این دستگاه ذخیره است.';$('syncStatus').className='status bad';notify('ابتدا اتصال پایگاه داده توسط دبیر تنظیم شود.');return}
- const btn=$('submitResultBtn');btn.disabled=true;btn.textContent='در حال ارسال...';
- const payload={student_name:name,class_name:cls||'بدون کلاس',lesson_id:'arabic7-lesson1',score:stats.score,correct_count:stats.correct,total_questions:stats.attempted,games_completed:stats.games,quizzes_completed:stats.quizzes||0,details:{badge:$('badgeStat').textContent,submitted_from:'student-web'}};
- const {error}=await cloud.from('lesson_results').insert(payload);
- btn.disabled=false;btn.textContent='ارسال نتیجه برای دبیر ☁️';
- if(error){$('syncStatus').textContent='ارسال انجام نشد: '+error.message;$('syncStatus').className='status bad';return}
- stats.submissions++;saveLocal();$('syncStatus').textContent='نتیجه با موفقیت در پایگاه داده مرکزی ثبت شد. دبیر می‌تواند آن را در پنل خود ببیند.';$('syncStatus').className='status ok';notify('کارنامه با موفقیت برای دبیر ارسال شد 🌟')
-}
-async function teacherLogin(e){
- e.preventDefault();if(!cloud){$('loginStatus').textContent='ابتدا تنظیمات اتصال ابری را در config.js تکمیل کنید.';$('loginStatus').className='status bad';$('loginStatus').classList.remove('hidden');return}
- const btn=$('loginBtn');btn.disabled=true;btn.textContent='در حال ورود...';
- const {data,error}=await cloud.auth.signInWithPassword({email:$('teacherEmail').value.trim(),password:$('teacherPassword').value});
- btn.disabled=false;btn.textContent='ورود به پنل';
- if(error){$('loginStatus').textContent='ورود ناموفق بود: '+error.message;$('loginStatus').className='status bad';$('loginStatus').classList.remove('hidden');return}
- const {data:allowed,error:allowErr}=await cloud.rpc('is_allowed_teacher');
- if(allowErr||allowed!==true){await cloud.auth.signOut();$('loginStatus').textContent='این حساب در فهرست دبیران مجاز ثبت نشده است. ایمیل دبیر را در جدول مجازها اضافه کنید.';$('loginStatus').className='status bad';$('loginStatus').classList.remove('hidden');return}
- $('loginStatus').classList.add('hidden');$('teacherLogin').classList.add('hidden');$('teacherDashboard').classList.remove('hidden');$('teacherWelcome').textContent='خوش آمدید، '+(data.user.email||'دبیر گرامی');await loadTeacherData()
-}
-async function teacherLogout(){if(cloud)await cloud.auth.signOut();$('teacherDashboard').classList.add('hidden');$('teacherLogin').classList.remove('hidden');teacherRows=[]}
-async function loadTeacherData(){
- if(!cloud)return;const {data,error}=await cloud.from('lesson_results').select('*').order('created_at',{ascending:false}).limit(1000);
- if(error){notify('دریافت گزارش ناموفق بود: '+error.message);return}
- teacherRows=data||[];renderTeacherStats();renderTeacherTable()
-}
-function renderTeacherStats(){
- const unique=new Set(teacherRows.map(x=>x.student_name+'|'+x.class_name));const avg=teacherRows.length?teacherRows.reduce((s,x)=>s+(x.score||0),0)/teacherRows.length:0;const attempted=teacherRows.reduce((s,x)=>s+(x.total_questions||0),0);const correct=teacherRows.reduce((s,x)=>s+(x.correct_count||0),0);
- $('tSubmissions').textContent=fa(teacherRows.length);$('tStudents').textContent=fa(unique.size);$('tAverage').textContent=fa(Math.round(avg));$('tAccuracy').textContent=fa(attempted?Math.round(correct/attempted*100):0)+'٪';
- const ranges=[0,25,50,75,100],counts=ranges.map((min,i)=>teacherRows.filter(x=>(x.score||0)>=min&&(i===4?(x.score||0)<=1000:(x.score||0)<ranges[i+1])).length),max=Math.max(1,...counts);
- $('scoreBars').innerHTML=counts.map((c,i)=>`<div class="bar-wrap"><b style="font-size:11px">${fa(c)}</b><div class="bar" style="height:${Math.max(3,c/max*95)}px"></div><small>${i===4?'۱۰۰+':fa(ranges[i])+'+'}</small></div>`).join('');
- const classes=[...new Set(teacherRows.map(x=>x.class_name).filter(Boolean))].sort();$('filterClass').innerHTML='<option value="">همه کلاس‌ها</option>'+classes.map(c=>`<option value="${safe(c)}">${safe(c)}</option>`).join('');
-}
-function renderTeacherTable(){
- let rows=[...teacherRows],name=$('filterName').value.trim().toLowerCase(),cls=$('filterClass').value,sort=$('filterSort').value;
- if(name)rows=rows.filter(x=>String(x.student_name).toLowerCase().includes(name));if(cls)rows=rows.filter(x=>x.class_name===cls);
- if(sort==='score')rows.sort((a,b)=>(b.score||0)-(a.score||0));else if(sort==='name')rows.sort((a,b)=>a.student_name.localeCompare(b.student_name,'fa'));else rows.sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
- $('teacherRows').innerHTML=rows.length?rows.map(x=>`<tr><td>${safe(x.student_name)}</td><td>${safe(x.class_name||'—')}</td><td>${fa(x.score||0)}</td><td>${fa(x.games_completed||0)}</td><td>${fa(x.quizzes_completed||0)}</td><td>${fa(x.correct_count||0)} از ${fa(x.total_questions||0)}</td><td>${new Date(x.created_at).toLocaleString('fa-IR')}</td></tr>`).join(''):'<tr><td colspan="7">نتیجه‌ای برای این فیلتر پیدا نشد.</td></tr>'
-}
-function exportCSV(){
- const rows=[['نام دانش‌آموز','کلاس','امتیاز','بازی‌های تکمیل‌شده','آزمون‌های تکمیل‌شده','پاسخ درست','کل پرسش‌ها','تاریخ']];
- teacherRows.forEach(x=>rows.push([x.student_name,x.class_name,x.score,x.games_completed,x.quizzes_completed,x.correct_count,x.total_questions,new Date(x.created_at).toLocaleString('fa-IR')]));
- const csv='\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- const a=document.createElement('a'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.href=url;a.download='گزارش_عربی_هفتم.csv';a.click();URL.revokeObjectURL(url)
-}
-renderAlphabet();renderGlossary();loadLocal();initCloud();
-</script>
-</body></html>
+let index=0,answers=Array(questions.length).fill(null),checked=Array(questions.length).fill(false);
+const $=id=>document.getElementById(id);function show(id){$(id).classList.remove('hidden')}function hide(id){$(id).classList.add('hidden')}
+function start(){hide('start');hide('result');show('quiz');render()}
+function render(){const q=questions[index];$('counter').textContent=`پرسش ${index+1} از ${questions.length}`;$('kind').textContent=q.type;$('progress').style.width=((index+1)/questions.length*100)+'%';$('question').textContent=q.q;$('options').innerHTML='';q.a.forEach((v,i)=>{let lab=document.createElement('label');lab.className='option';let inp=document.createElement('input');inp.type=q.multi?'checkbox':'radio';inp.name='answer';inp.value=i;inp.checked=(answers[index]||[]).includes(i);inp.disabled=checked[index];let span=document.createElement('span');span.textContent=v;lab.append(inp,span);$('options').append(lab)});$('feedback').className='feedback hidden';if(checked[index])feedback();$('prev').disabled=index===0;$('check').classList.toggle('hidden',checked[index]);$('next').classList.toggle('hidden',!checked[index]);$('next').textContent=index===questions.length-1?'دیدن نتیجه':'سؤال بعدی';}
+function selected(){return [...document.querySelectorAll('#options input:checked')].map(x=>Number(x.value))}
+function isCorrect(q,sel){return sel.length===q.c.length&&q.c.every(v=>sel.includes(v))}
+function feedback(){const q=questions[index],sel=answers[index]||[],ok=isCorrect(q,sel);$('feedback').className='feedback '+(ok?'good':'bad');$('feedback').textContent=(ok?'آفرین! پاسخ شما درست است. ':'پاسخ شما درست نیست. ')+q.hint+' '+sel.map(v=>q.f[v]).join(' ');}
+$('begin').onclick=start;$('prev').onclick=()=>{if(index>0){index--;render()}};$('check').onclick=()=>{let s=selected();if(!s.length){alert('لطفاً دست‌کم یک گزینه را انتخاب کنید.');return}answers[index]=s;checked[index]=true;render()};$('next').onclick=()=>{if(index<questions.length-1){index++;render()}else result()};function result(){hide('quiz');show('result');let score=questions.reduce((n,q,i)=>n+(isCorrect(q,answers[i]||[])?1:0),0);$('score').textContent=`${score} از ${questions.length}`;$('summary').textContent=`شما به ${score} پرسش از ${questions.length} پرسش پاسخ صحیح داده‌اید. برای مرور نکات، پاسخ‌ها را بررسی کنید.`;$('review').innerHTML='';questions.forEach((q,i)=>{let li=document.createElement('li');let ok=isCorrect(q,answers[i]||[]);li.textContent=`${i+1}. ${ok?'✓ درست':'✗ نادرست'} — ${q.q}`;$('review').append(li)})}$('restart').onclick=()=>{index=0;answers=Array(questions.length).fill(null);checked=Array(questions.length).fill(false);start()};
+</script></body></html>
